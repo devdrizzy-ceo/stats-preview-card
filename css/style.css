@@ -92,6 +92,8 @@ p {
       
         display: flex;
         flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
     }
 
  .right{
@@ -110,7 +112,8 @@ p {
     flex-direction: column;
     gap: 30px;
     align-items: center;
-    margin-top: 0px ;
+    margin: 0px auto ;
+    justify-content: center;
 }
 p{
     margin-bottom: 0px;
